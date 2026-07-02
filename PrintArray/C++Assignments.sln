@@ -7,6 +7,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PrintArray", "PrintArray\Pr
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FizzBuzz", "FizzBuzz\FizzBuzz.vcxproj", "{D48B16B6-9922-45A9-98C7-B89A80D803AC}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MininumElement", "MininumElement\MininumElement.vcxproj", "{C1CF017C-C21A-4CE0-A545-3FD215A3180D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -31,6 +33,14 @@ Global
 		{D48B16B6-9922-45A9-98C7-B89A80D803AC}.Release|x64.Build.0 = Release|x64
 		{D48B16B6-9922-45A9-98C7-B89A80D803AC}.Release|x86.ActiveCfg = Release|Win32
 		{D48B16B6-9922-45A9-98C7-B89A80D803AC}.Release|x86.Build.0 = Release|Win32
+		{C1CF017C-C21A-4CE0-A545-3FD215A3180D}.Debug|x64.ActiveCfg = Debug|x64
+		{C1CF017C-C21A-4CE0-A545-3FD215A3180D}.Debug|x64.Build.0 = Debug|x64
+		{C1CF017C-C21A-4CE0-A545-3FD215A3180D}.Debug|x86.ActiveCfg = Debug|Win32
+		{C1CF017C-C21A-4CE0-A545-3FD215A3180D}.Debug|x86.Build.0 = Debug|Win32
+		{C1CF017C-C21A-4CE0-A545-3FD215A3180D}.Release|x64.ActiveCfg = Release|x64
+		{C1CF017C-C21A-4CE0-A545-3FD215A3180D}.Release|x64.Build.0 = Release|x64
+		{C1CF017C-C21A-4CE0-A545-3FD215A3180D}.Release|x86.ActiveCfg = Release|Win32
+		{C1CF017C-C21A-4CE0-A545-3FD215A3180D}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
