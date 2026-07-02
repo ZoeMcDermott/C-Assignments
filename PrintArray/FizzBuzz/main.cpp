@@ -27,6 +27,15 @@ int main()
 	std::cout << FizzBuzz(3) << "\n";
 	std::cout << FizzBuzz(5) << "\n";
 	std::cout << FizzBuzz(15) << "\n";
+
+	for (int i = 1; i <= 20; i++)
+	{
+		std::cout << FizzBuzz(i);
+		if (i != 20)
+		{
+			std::cout << ", ";
+		}
+	}
 	
 	return 0;
 }
