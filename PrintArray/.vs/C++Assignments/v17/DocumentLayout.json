@@ -5,10 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{416D660D-05A0-407F-AA81-4A595095EE8E}|Statistics\\Statistics.vcxproj|C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\PrintArray\\Statistics\\StatMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{416D660D-05A0-407F-AA81-4A595095EE8E}|Statistics\\Statistics.vcxproj|solutionrelative:Statistics\\StatMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C1CF017C-C21A-4CE0-A545-3FD215A3180D}|MininumElement\\MininumElement.vcxproj|C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\PrintArray\\MininumElement\\MinElMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{C1CF017C-C21A-4CE0-A545-3FD215A3180D}|MininumElement\\MininumElement.vcxproj|solutionrelative:MininumElement\\MinElMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -28,22 +24,10 @@
               "RelativeDocumentMoniker": "Statistics\\StatMain.cpp",
               "ToolTip": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\PrintArray\\Statistics\\StatMain.cpp",
               "RelativeToolTip": "Statistics\\StatMain.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-07-03T06:02:33.718Z",
+              "WhenOpened": "2026-07-04T03:35:51.291Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MinElMain.cpp",
-              "DocumentMoniker": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\PrintArray\\MininumElement\\MinElMain.cpp",
-              "RelativeDocumentMoniker": "MininumElement\\MinElMain.cpp",
-              "ToolTip": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\PrintArray\\MininumElement\\MinElMain.cpp",
-              "RelativeToolTip": "MininumElement\\MinElMain.cpp",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-07-02T06:42:48.95Z"
             }
           ]
         }
