@@ -42,4 +42,46 @@ Player applyPotion(Player& player, PotionType potion)
 		default:
 			break;
 	}
+
+	return player;
+}
+
+void showPlayerStats(Player player)
+{
+	std::cout << "Health: " << player.health << "\n";
+	std::cout << "Speed: " << player.speed << "\n";
+	std::cout << "Strength: " << player.strength << "\n";
+	std::cout << "Magic: " << player.magic << "\n";
+}
+
+int main()
+{
+	Player healthPlayer;
+	std::cout << "Health Potion" << "\n";
+	applyPotion(healthPlayer, HEALTH);
+	showPlayerStats(healthPlayer);
+
+	std::cout << "\n\n" << "------------------------------";
+
+	Player speedPlayer;
+	std::cout << "\n\n" << "Speed Potion" << "\n";
+	applyPotion(speedPlayer, SPEED);
+	showPlayerStats(speedPlayer);
+
+	std::cout << "\n\n" << "------------------------------";
+
+	Player strengthPlayer;
+	std::cout << "\n\n" << "Strength Potion" << "\n";
+	applyPotion(strengthPlayer, STRENGTH);
+	showPlayerStats(strengthPlayer);
+
+	std::cout << "\n\n" << "------------------------------";
+
+	Player magicPlayer;
+	std::cout << "\n\n" << "Magic Potion" << "\n";
+	applyPotion(magicPlayer, MAGIC);
+	showPlayerStats(magicPlayer);
+
+	
+	return 0;
 }
