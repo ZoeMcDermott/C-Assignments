@@ -25,4 +25,23 @@ int main()
 	std::cout << LinearSearch(array, 20, 7) << "\n";
 	std::cout << LinearSearch(array, 20, 67) << "\n";
 	std::cout << LinearSearch(array, 20, 88) << "\n";
+
+	bool cont = true;
+	while (cont)
+	{
+		std::cout << "What value would you like to find the location of? ";
+		int searchValue;
+		std::cin >> searchValue;
+		int location = LinearSearch(array, 20, searchValue);
+		if (location != -1)
+		{
+			std::cout << "The value is at the index: " << location;
+			cont = false;
+		}
+		else
+		{
+			std::cout << "This value could not be found\n\n";
+		}
+	}
+	
 }
