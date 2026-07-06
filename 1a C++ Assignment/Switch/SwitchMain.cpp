@@ -1,45 +1,49 @@
 #include <iostream>
 
-struct Player
-{
-	int health = 30;
-	int speed = 10;
-	int strength = 15;
-	int magic = 30;
-};
-
 enum PotionType
 {
-	HEALTH = 1,
+	HEALTH,
 	SPEED,
 	STRENGTH,
 	MAGIC,
 	NOPOTION
 };
 
-Player applyPotion(Player& player, PotionType potion)
+struct Player
 {
-	switch (potion)
+	int health = 30;
+	int speed = 10;
+	int strength = 15;
+	int magic = 30;
+	PotionType potion;
+};
+
+Player applyPotion(Player& player)
+{
+	switch (player.potion)
 	{
-		case 1:
+	case PotionType::HEALTH:
 			player.health = 100;
 			break;
-		case 2:
+		case PotionType::SPEED:
 			player.speed = 50;
 			player.health -= 10;
 			player.strength -= 10;
 			player.magic = 10;
 			break;
-		case 3:
+		case PotionType::STRENGTH:
 			player.speed = 25;
 			player.health *= 2;
 			player.strength = 200;
 			break;
-		case 4:
+		case PotionType::MAGIC:
 			player.strength = 10;
 			player.magic = 100;
 			break;
+		case PotionType::NOPOTION:
+			break;
 		default:
+			std::cout << "Error";
 			break;
 	}
 
@@ -56,31 +60,32 @@ void showPlayerStats(Player player)
 
 int main()
 {
-	Player healthPlayer;
+	Player player;
+	player.potion = HEALTH;
 	std::cout << "Health Potion" << "\n";
-	applyPotion(healthPlayer, HEALTH);
-	showPlayerStats(healthPlayer);
+	applyPotion(player);
+	showPlayerStats(player);
 
 	std::cout << "\n\n" << "------------------------------";
 
-	Player speedPlayer;
+	player.potion = SPEED;
 	std::cout << "\n\n" << "Speed Potion" << "\n";
-	applyPotion(speedPlayer, SPEED);
-	showPlayerStats(speedPlayer);
+	applyPotion(player);
+	showPlayerStats(player);
 
 	std::cout << "\n\n" << "------------------------------";
 
-	Player strengthPlayer;
+	player.potion = STRENGTH;
 	std::cout << "\n\n" << "Strength Potion" << "\n";
-	applyPotion(strengthPlayer, STRENGTH);
-	showPlayerStats(strengthPlayer);
+	applyPotion(player);
+	showPlayerStats(player);
 
 	std::cout << "\n\n" << "------------------------------";
 
-	Player magicPlayer;
+	player.potion = MAGIC;
 	std::cout << "\n\n" << "Magic Potion" << "\n";
-	applyPotion(magicPlayer, MAGIC);
-	showPlayerStats(magicPlayer);
+	applyPotion(player);
+	showPlayerStats(player);
 
 	
 	return 0;
