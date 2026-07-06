@@ -1,8 +1,10 @@
-int LinearSearch(int array[], int targetValue, const int arrayLength)
+#include <iostream>
+
+int LinearSearch(int array[], const int arrayLength, int targetValue)
 {
 	for (int i = 0; i < arrayLength; i++)
 	{
-		if (i == array[i])
+		if (array[i] == targetValue)
 		{
 			return i;
 			break;
@@ -12,4 +14,15 @@ int LinearSearch(int array[], int targetValue, const int arrayLength)
 			return -1;
 		}
 	}
+}
+
+int main()
+{
+	const int arrayLength = 20;
+	int array[arrayLength] = { 67,13,3,89,43,2,19,71,5,61,97,7,37,31,17,11,83,53,23,29 };
+
+	std::cout << LinearSearch(array, 20, 3) << "\n";
+	std::cout << LinearSearch(array, 20, 7) << "\n";
+	std::cout << LinearSearch(array, 20, 67) << "\n";
+	std::cout << LinearSearch(array, 20, 88) << "\n";
 }
