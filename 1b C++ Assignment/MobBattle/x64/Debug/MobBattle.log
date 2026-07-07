@@ -1,0 +1,3 @@
+﻿  MobBattMain.cpp
+C:\Users\gadge\OneDrive\Desktop\AIE Stuff\GitHub - Assignments\C++ Assignments\1b C++ Assignment\MobBattle\MobBattMain.cpp(28,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  MobBattle.vcxproj -> C:\Users\gadge\OneDrive\Desktop\AIE Stuff\GitHub - Assignments\C++ Assignments\1b C++ Assignment\x64\Debug\MobBattle.exe
