@@ -46,8 +46,8 @@ int BinarySearch(int array[], int startIndex, int endIndex, int key)
         {
             startIndex = pivot + 1;
         }
-        return -1;
     }
+    return -1;
 }
 
 void PrintArray(int array[], const int arrayLength)
@@ -77,6 +77,14 @@ int main()
     }
     if (!wrongOrder)
     {
-        std::cout << "Everythings sorted properly :)";
+        std::cout << "Everythings sorted properly :)\n";
     }
+
+    PrintArray(array, arrayLength);
+
+    std::cout << BinarySearch(array, 0, arrayLength, 11) << "\n";
+    std::cout << BinarySearch(array, 0, arrayLength, 23) << "\n";
+    std::cout << BinarySearch(array, 0, arrayLength, 97) << "\n";
+    std::cout << BinarySearch(array, 0, arrayLength, 88) << "\n";
+
 }
