@@ -87,4 +87,23 @@ int main()
     std::cout << BinarySearch(array, 0, arrayLength, 97) << "\n";
     std::cout << BinarySearch(array, 0, arrayLength, 88) << "\n";
 
+    bool user = true;
+    while (user)
+    {
+        int searchValue;
+        std::cout << "Please say which value you would like to find? ";
+        std::cin >> searchValue;
+        
+        int foundValue = BinarySearch(array, 0, arrayLength, searchValue);
+        if (foundValue != -1)
+        {
+            std::cout << "Your value was found at: " << foundValue;
+            user = false;
+        }
+        else
+        {
+            std::cout << "Your value was not found\n\n";
+        }
+    }
+
 }
