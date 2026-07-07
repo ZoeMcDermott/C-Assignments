@@ -24,6 +24,7 @@
     <ProjectGuid>{5184ce25-ea6c-412b-9c3c-8e3d36141eef}</ProjectGuid>
     <RootNamespace>BubbleSort</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>BubbleSort&amp;BinSear</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">

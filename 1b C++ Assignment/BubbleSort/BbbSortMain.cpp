@@ -29,7 +29,28 @@ void BubbleSort(int array[], const int arrayLength)
     }
 }
 
-void print_array(int array[], const int arrayLength)
+int BinarySearch(int array[], int startIndex, int endIndex, int key)
+{
+    while (startIndex <= endIndex)
+    {
+        int pivot = (startIndex + endIndex) / 2;
+        if (array[pivot] == key)
+        {
+            return pivot;
+        }
+        else if (key < array[pivot])
+        {
+            endIndex = pivot - 1;
+        }
+        else
+        {
+            startIndex = pivot + 1;
+        }
+        return -1;
+    }
+}
+
+void PrintArray(int array[], const int arrayLength)
 {
     for (int i = 0; i < arrayLength; ++i)
     {
