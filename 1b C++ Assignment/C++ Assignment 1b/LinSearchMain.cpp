@@ -1,5 +1,6 @@
 #include <iostream>
 
+//Searches through an array for a specific value and returning its location. Or -1 if it isn't there
 int LinearSearch(int array[], const int arrayLength, int targetValue)
 {
 	for (int i = 0; i < arrayLength; i++)
@@ -26,6 +27,7 @@ int main()
 	std::cout << LinearSearch(array, 20, 67) << "\n";
 	std::cout << LinearSearch(array, 20, 88) << "\n";
 
+	//a loop that asks the user for a number. Repeats until the user finds the value
 	bool cont = true;
 	while (cont)
 	{

@@ -1,5 +1,6 @@
 #include <iostream>
 
+//Swaps two integers using points
 void Swap(int* a, int* b)
 {
 	int temp = *a;
