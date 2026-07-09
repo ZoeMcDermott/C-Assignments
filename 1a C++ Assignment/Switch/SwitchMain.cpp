@@ -1,5 +1,6 @@
 #include <iostream>
 
+//the potions the player can use
 enum PotionType
 {
 	HEALTH,
@@ -9,6 +10,8 @@ enum PotionType
 	NOPOTION
 };
 
+
+//Constructs a player, with set stats, including the ability to have a potion applied to them.
 struct Player
 {
 	int health = 30;
@@ -18,6 +21,7 @@ struct Player
 	PotionType potion;
 };
 
+//takes in a player variable and depending on the potion applied, changes the stats to match. This changed player is then returned
 Player applyPotion(Player& player)
 {
 	switch (player.potion)
@@ -50,6 +54,7 @@ Player applyPotion(Player& player)
 	return player;
 }
 
+//outputs the player stats, minus the potion
 void showPlayerStats(Player player)
 {
 	std::cout << "Health: " << player.health << "\n";
@@ -61,6 +66,8 @@ void showPlayerStats(Player player)
 int main()
 {
 	Player player;
+
+	//applying the health potion
 	player.potion = HEALTH;
 	std::cout << "Health Potion" << "\n";
 	applyPotion(player);
@@ -68,6 +75,7 @@ int main()
 
 	std::cout << "\n\n" << "------------------------------";
 
+	//applying the speed potion
 	player.potion = SPEED;
 	std::cout << "\n\n" << "Speed Potion" << "\n";
 	applyPotion(player);
@@ -75,6 +83,7 @@ int main()
 
 	std::cout << "\n\n" << "------------------------------";
 
+	//applying the strength potion
 	player.potion = STRENGTH;
 	std::cout << "\n\n" << "Strength Potion" << "\n";
 	applyPotion(player);
@@ -82,6 +91,7 @@ int main()
 
 	std::cout << "\n\n" << "------------------------------";
 
+	//applying the magic potion
 	player.potion = MAGIC;
 	std::cout << "\n\n" << "Magic Potion" << "\n";
 	applyPotion(player);

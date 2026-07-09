@@ -1,5 +1,6 @@
 #include <iostream>
 
+//This function prints an array out, adding commas between each number, sans the last one
 void PrintArray(int array[], const int arrayLength)
 {
 	for (int i = 0; i < arrayLength; i++)

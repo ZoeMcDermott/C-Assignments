@@ -5,6 +5,22 @@
     {
       "AbsoluteMoniker": "D:0:0:{C79A08E6-5EC0-4F3C-BDE5-665047326707}|Switch\\Switch.vcxproj|C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\Switch\\SwitchMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{C79A08E6-5EC0-4F3C-BDE5-665047326707}|Switch\\Switch.vcxproj|solutionrelative:Switch\\SwitchMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{416D660D-05A0-407F-AA81-4A595095EE8E}|Statistics\\Statistics.vcxproj|C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\Statistics\\StatMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{416D660D-05A0-407F-AA81-4A595095EE8E}|Statistics\\Statistics.vcxproj|solutionrelative:Statistics\\StatMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54752A12-C208-4FA4-AE33-5EFF46890999}|PrintArray\\PrintArray.vcxproj|C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\PrintArray\\PrintArrayMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{54752A12-C208-4FA4-AE33-5EFF46890999}|PrintArray\\PrintArray.vcxproj|solutionrelative:PrintArray\\PrintArrayMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1CF017C-C21A-4CE0-A545-3FD215A3180D}|MininumElement\\MininumElement.vcxproj|C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\MininumElement\\MinElMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C1CF017C-C21A-4CE0-A545-3FD215A3180D}|MininumElement\\MininumElement.vcxproj|solutionrelative:MininumElement\\MinElMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D48B16B6-9922-45A9-98C7-B89A80D803AC}|FizzBuzz\\FizzBuzz.vcxproj|C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\FizzBuzz\\FizzBuzzMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D48B16B6-9922-45A9-98C7-B89A80D803AC}|FizzBuzz\\FizzBuzz.vcxproj|solutionrelative:FizzBuzz\\FizzBuzzMain.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +30,60 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatMain.cpp",
+              "DocumentMoniker": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\Statistics\\StatMain.cpp",
+              "RelativeDocumentMoniker": "Statistics\\StatMain.cpp",
+              "ToolTip": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\Statistics\\StatMain.cpp",
+              "RelativeToolTip": "Statistics\\StatMain.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-09T04:05:50.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PrintArrayMain.cpp",
+              "DocumentMoniker": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\PrintArray\\PrintArrayMain.cpp",
+              "RelativeDocumentMoniker": "PrintArray\\PrintArrayMain.cpp",
+              "ToolTip": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\PrintArray\\PrintArrayMain.cpp",
+              "RelativeToolTip": "PrintArray\\PrintArrayMain.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-09T03:59:47.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MinElMain.cpp",
+              "DocumentMoniker": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\MininumElement\\MinElMain.cpp",
+              "RelativeDocumentMoniker": "MininumElement\\MinElMain.cpp",
+              "ToolTip": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\MininumElement\\MinElMain.cpp",
+              "RelativeToolTip": "MininumElement\\MinElMain.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-09T03:58:47.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FizzBuzzMain.cpp",
+              "DocumentMoniker": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\FizzBuzz\\FizzBuzzMain.cpp",
+              "RelativeDocumentMoniker": "FizzBuzz\\FizzBuzzMain.cpp",
+              "ToolTip": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\FizzBuzz\\FizzBuzzMain.cpp",
+              "RelativeToolTip": "FizzBuzz\\FizzBuzzMain.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-09T03:45:47.838Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +92,7 @@
               "RelativeDocumentMoniker": "Switch\\SwitchMain.cpp",
               "ToolTip": "C:\\Users\\gadge\\OneDrive\\Desktop\\AIE Stuff\\GitHub - Assignments\\C\u002B\u002B Assignments\\1a C\u002B\u002B Assignment\\Switch\\SwitchMain.cpp",
               "RelativeToolTip": "Switch\\SwitchMain.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAF0AAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-07-04T06:52:19.857Z",
               "EditorCaption": ""

@@ -1,9 +1,11 @@
 #include <iostream>
 
+//this function calculates the hit accuracy by dividing the number of hits a player makes and the number of shots they fire and times the result by 100.
 int CalculateHitAccuracy(float numOfHits, float numOfShotsFired)
 {
 	float hitAccuracy = (numOfHits / numOfShotsFired) * 100;
 
+	//there is also a little bit of error checking to make sure the player has fired more times than they've hit, and neither are lower than 0
 	if (numOfHits <= numOfShotsFired && numOfShotsFired >= 0 && numOfHits >= 0)
 	{
 		if (hitAccuracy >= 0)

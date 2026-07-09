@@ -1,5 +1,6 @@
 #include <iostream>
 
+//returns the smallest number in an array
 int MinElement(int array[], const int arrayLength)
 {
 	int element = array[0];
