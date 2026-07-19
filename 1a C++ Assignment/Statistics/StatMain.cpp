@@ -1,20 +1,21 @@
 #include <iostream>
 #include <assert.h>
 
-//this function calculates the hit accuracy by dividing the number of hits a player makes and the number of shots they fire and times the result by 100.
+//Calculate Hit Accuracy function
+//Takes in the number of shots fired and the number of actual hits the player makes
+//Returns the two number divided by each other and times by 100
 int CalculateHitAccuracy(float numOfHits, float numOfShotsFired)
 {
+	assert(numOfHits >= 0);
+	assert(numOfShotsFired >= 0);
+	assert(numOfHits <= numOfShotsFired);
+	
 	float hitAccuracy = (numOfHits / numOfShotsFired) * 100;
-
-	//there is also a little bit of error checking to make sure the player has fired more times than they've hit, and neither are lower than 0
-	if (numOfHits <= numOfShotsFired && numOfShotsFired >= 0 && numOfHits >= 0)
-	{
-		if (hitAccuracy >= 0)
-			return hitAccuracy;
-		else
-			return 0;
-
-	}
+	
+	if (hitAccuracy >= 0)
+		return hitAccuracy;
+	else
+		return 0;
 }
 
 int main()
