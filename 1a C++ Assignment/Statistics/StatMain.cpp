@@ -25,6 +25,4 @@ int main()
 	assert(CalculateHitAccuracy(13.0f, 13.0f) == 100);
 	assert(CalculateHitAccuracy(21.0f, 173.0f) == 12);
 	assert(CalculateHitAccuracy(0.0f, 0.0f) == 0);
-	
-	std::cout << "It works";
 }
