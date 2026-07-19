@@ -1,4 +1,5 @@
 #include <iostream>
+#include <assert.h>
 
 //this function calculates the hit accuracy by dividing the number of hits a player makes and the number of shots they fire and times the result by 100.
 int CalculateHitAccuracy(float numOfHits, float numOfShotsFired)
@@ -18,9 +19,11 @@ int CalculateHitAccuracy(float numOfHits, float numOfShotsFired)
 
 int main()
 {
-	std::cout << CalculateHitAccuracy(3.0f, 4.0f) << "\n";
-	std::cout << CalculateHitAccuracy(1.0f, 2.0f) << "\n";
-	std::cout << CalculateHitAccuracy(13.0f, 13.0f) << "\n";
-	std::cout << CalculateHitAccuracy(21.0f, 173.0f) << "\n";
-	std::cout << CalculateHitAccuracy(0.0f, 0.0f) << "\n";
+	assert(CalculateHitAccuracy(3.0f, 4.0f) == 75);
+	assert(CalculateHitAccuracy(1.0f, 2.0f) == 50);
+	assert(CalculateHitAccuracy(13.0f, 13.0f) == 100);
+	assert(CalculateHitAccuracy(21.0f, 173.0f) == 12);
+	assert(CalculateHitAccuracy(0.0f, 0.0f) == 0);
+	
+	std::cout << "It works";
 }
