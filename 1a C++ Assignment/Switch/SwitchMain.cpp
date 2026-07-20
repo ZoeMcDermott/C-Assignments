@@ -1,5 +1,6 @@
 #include <iostream>
 
+//the Potion type enum
 //the potions the player can use
 enum PotionType
 {
@@ -11,6 +12,7 @@ enum PotionType
 };
 
 
+//The player struct
 //Constructs a player, with set stats, including the ability to have a potion applied to them.
 struct Player
 {
@@ -18,13 +20,14 @@ struct Player
 	int speed = 10;
 	int strength = 15;
 	int magic = 30;
-	PotionType potion;
 };
 
-//takes in a player variable and depending on the potion applied, changes the stats to match. This changed player is then returned
-Player applyPotion(Player& player)
+//Apply potion function
+//Takes in a Player struct and a PotionType enum
+//Returns a new player struct that has had the correct potions effects applied to it
+Player ApplyPotion(Player player, PotionType potion)
 {
-	switch (player.potion)
+	switch (potion)
 	{
 	case PotionType::HEALTH:
 			player.health = 100;
@@ -54,8 +57,10 @@ Player applyPotion(Player& player)
 	return player;
 }
 
-//outputs the player stats, minus the potion
-void showPlayerStats(Player player)
+//Show Player Stats func
+//Takes in a player struct
+//Prints said players stats to the console
+void ShowPlayerStats(Player player)
 {
 	std::cout << "Health: " << player.health << "\n";
 	std::cout << "Speed: " << player.speed << "\n";
@@ -65,37 +70,33 @@ void showPlayerStats(Player player)
 
 int main()
 {
-	Player player;
+	const Player player;
 
 	//applying the health potion
-	player.potion = HEALTH;
 	std::cout << "Health Potion" << "\n";
-	applyPotion(player);
-	showPlayerStats(player);
+	const Player healthTest = ApplyPotion(player, HEALTH);
+	ShowPlayerStats(healthTest);
 
 	std::cout << "\n\n" << "------------------------------";
 
 	//applying the speed potion
-	player.potion = SPEED;
 	std::cout << "\n\n" << "Speed Potion" << "\n";
-	applyPotion(player);
-	showPlayerStats(player);
+	const Player speedTest = ApplyPotion(player, SPEED);
+	ShowPlayerStats(speedTest);
 
 	std::cout << "\n\n" << "------------------------------";
 
 	//applying the strength potion
-	player.potion = STRENGTH;
 	std::cout << "\n\n" << "Strength Potion" << "\n";
-	applyPotion(player);
-	showPlayerStats(player);
+	const Player strengthTest = ApplyPotion(player, STRENGTH);
+	ShowPlayerStats(strengthTest);
 
 	std::cout << "\n\n" << "------------------------------";
 
 	//applying the magic potion
-	player.potion = MAGIC;
 	std::cout << "\n\n" << "Magic Potion" << "\n";
-	applyPotion(player);
-	showPlayerStats(player);
+	const Player magicTest = ApplyPotion(player, MAGIC);
+	ShowPlayerStats(magicTest);
 
 	
 	return 0;
