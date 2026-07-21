@@ -1,4 +1,5 @@
 #include <iostream>
+#include <assert.h>
 
 //the Potion type enum
 //the potions the player can use
@@ -25,7 +26,7 @@ struct Player
 //Apply potion function
 //Takes in a Player struct and a PotionType enum
 //Returns a new player struct that has had the correct potions effects applied to it
-Player ApplyPotion(Player player, PotionType potion)
+Player ApplyPotion(PotionType potion, Player player)
 {
 	switch (potion)
 	{
@@ -74,28 +75,44 @@ int main()
 
 	//applying the health potion
 	std::cout << "Health Potion" << "\n";
-	const Player healthTest = ApplyPotion(player, HEALTH);
+	const Player healthTest = ApplyPotion(HEALTH, player);
+	assert(healthTest.health == 100);
+	assert(healthTest.speed == 10);
+	assert(healthTest.strength == 15);
+	assert(healthTest.magic == 30);
 	ShowPlayerStats(healthTest);
 
 	std::cout << "\n\n" << "------------------------------";
 
 	//applying the speed potion
 	std::cout << "\n\n" << "Speed Potion" << "\n";
-	const Player speedTest = ApplyPotion(player, SPEED);
+	const Player speedTest = ApplyPotion(SPEED, player);
+	assert(speedTest.health == 20);
+	assert(speedTest.speed == 50);
+	assert(speedTest.strength == 5);
+	assert(speedTest.magic == 10);
 	ShowPlayerStats(speedTest);
 
 	std::cout << "\n\n" << "------------------------------";
 
 	//applying the strength potion
 	std::cout << "\n\n" << "Strength Potion" << "\n";
-	const Player strengthTest = ApplyPotion(player, STRENGTH);
+	const Player strengthTest = ApplyPotion(STRENGTH, player);
+	assert(strengthTest.health == 60);
+	assert(strengthTest.speed == 25);
+	assert(strengthTest.strength == 200);
+	assert(strengthTest.magic == 30);
 	ShowPlayerStats(strengthTest);
 
 	std::cout << "\n\n" << "------------------------------";
 
 	//applying the magic potion
 	std::cout << "\n\n" << "Magic Potion" << "\n";
-	const Player magicTest = ApplyPotion(player, MAGIC);
+	const Player magicTest = ApplyPotion(MAGIC, player);
+	assert(magicTest.health == 30);
+	assert(magicTest.speed == 10);
+	assert(magicTest.strength == 10);
+	assert(magicTest.magic == 100);
 	ShowPlayerStats(magicTest);
 
 	
