@@ -1,5 +1,6 @@
 #include <iostream>
 
+//Constructs a mob, that has a name, attack die, damage and health.
 struct Mob {
 	std::string name;
 	int attackDie;
@@ -7,6 +8,7 @@ struct Mob {
 	int health;
 };
 
+//This takes two mobs, randomly calculates their attacks based on their attack die, and whoever's is higher goes first attacking the other mob.
 void MobBattle(Mob& mob1, Mob& mob2)
 {
 	int mob1Attack = (rand() % mob1.attackDie) + 1;
@@ -27,18 +29,21 @@ int main()
 {
 	srand(time(0));
 	
+	//Creates a goblin named Gerebert
 	Mob goblin;
 	goblin.name = "Gerbert";
 	goblin.attackDie = 8;
 	goblin.damageRate = 6;
 	goblin.health = 25;
 
+	//Creates a troll named Trevor
 	Mob troll;
 	troll.name = "Trevor";
 	troll.attackDie = 12;
 	troll.damageRate = 4;
 	troll.health = 28;
 
+	//Has Trevor and Gerbert fighting against each other. It's a loop that keeps calling MobBattle, until one of both of their health falls below 0
 	bool battleComences = true;
 	int round = 1;
 	while (battleComences)
